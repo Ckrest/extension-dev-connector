@@ -1,0 +1,7 @@
+{
+  "name": "extension-dev-connector",
+  "description": "HTTP bridge server for programmatic Chrome extension development control",
+  "topics": ["chrome", "extension", "development", "automation", "python"],
+  "private": false,
+  "homepage": "https://ckrest.dev/projects/extension-dev-connector/"
+}
